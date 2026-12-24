@@ -1,5 +1,9 @@
 # CLAUDE.md — RAR Inbox AI Assist
 
+@AGENTS.md
+
+The import above loads the shared RAR AI Project OS rules (v3.3.0). The rules below and the six documents in `docs/` stay authoritative: where they are stricter or differ, follow them and report the conflict. Task status lives in `docs/06_Plan.md`; `.rar-ai/PROJECT_STATE.md` only points to it.
+
 Binding instructions for Claude Code (and any Claude session) working in this repository.
 
 ## What this project is

@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "id": "RAR-Inbox-AI-Assist",
+  "profile": "wordpress",
+  "risk": "high",
+  "production_auto": false
+}

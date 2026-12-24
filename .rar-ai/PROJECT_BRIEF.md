@@ -1,0 +1,11 @@
+# Project brief
+- Repository: `ruhulaminrevens/RAR-Inbox-AI-Assist` (public). Default branch: `main`.
+- **Binding project rules: root `CLAUDE.md`. Every AI agent must read it, not only Claude.**
+- Purpose / users: a Chrome extension and WordPress plugin that draft inbox replies from approved facts. Staff review and send; the product never sends.
+- Requirements and architecture: `docs/01_PRD.md` to `docs/05_Schema.md`. Tasks, gates and status: `docs/06_Plan.md`. Decisions: `docs/DECISIONS.md`.
+- Stack: Chrome MV3 extension in plain ES modules, WordPress plugin for PHP 7.4 to 8.4, optional WooCommerce.
+- Build / tests: "Useful commands" in `CLAUDE.md` and `.github/workflows/ci.yml`.
+- Critical data / security: no raw conversation text, customer data or keys in the repository, tables, logs or fixtures. See `SECURITY.md` and `docs/PRIVACY.md`.
+- Release: nabiad.com changes need a recorded backup and the owner's approval. Gates and sign-off: `docs/PRODUCTION_READINESS.md`.
+- Acceptance criteria: per task in `docs/06_Plan.md`.
+- Protocol revision pinned: 1.1 (Project OS v3.3.0)
